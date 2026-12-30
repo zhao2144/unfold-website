@@ -1,0 +1,138 @@
+
+body.visit-document {
+    margin: 0;
+    background: #fff;
+}
+
+
+.visit-stage {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+
+.visit-canvas {
+    position: relative;
+    width: 1573px;
+    height: 1005px;
+    overflow: hidden;
+    transform-origin: top left;
+    background: #f8f6ef url("image/Union.png") center / cover no-repeat;
+}
+
+
+.visit-heading {
+    position: absolute;
+    top: 280px;
+    left: 340px;
+    margin: 0;
+    color: #000;
+    font-family: "Montserrat-Black", Arial, sans-serif;
+    font-size: 64px;
+    font-weight: 900;
+    line-height: 1.1;
+}
+
+
+.visit-note {
+    position: absolute;
+    top: 370px;
+    left: 330px;
+    width: 920px;
+    height: 350px;
+    box-sizing: border-box;
+    border: 1px solid #000;
+    background: #ffbac4;
+    transform: rotate(1.322deg);
+    transform-origin: center;
+}
+
+
+.visit-information {
+    position: absolute;
+    top: 48px;
+    left: 50px;
+    width: 818px;
+    height: 250px;
+    box-sizing: border-box;
+    padding: 4px 24px 8px 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+    color: #000;
+    font-family: "Ligconsolata", "Courier New", monospace;
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 28px;
+    letter-spacing: 2px;
+    scrollbar-width: thin;
+    scrollbar-color: #8b505a transparent;
+    overscroll-behavior: contain;
+}
+
+.visit-information p {
+    margin: 0;
+}
+
+
+.visit-addresses {
+    margin-top: 28px;
+}
+
+.visit-addresses > div {
+    display: flex;
+    gap: 24px;
+    align-items: baseline;
+}
+
+.visit-addresses span {
+    flex: 0 0 192px;
+}
+
+
+.visit-information a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.visit-transit {
+    white-space: nowrap;
+}
+
+.visit-information a:hover {
+    text-decoration-thickness: 2px;
+}
+
+.visit-information:focus-visible,
+.visit-information a:focus-visible {
+    outline: 2px dashed #000;
+    outline-offset: 5px;
+}
+
+
+.visit-text {
+    text-decoration: none;
+}
+
+.visit-exhibition-link {
+    color: inherit;
+    text-decoration: none;
+    transition: scale 0.25s ease;
+}
+
+.visit-exhibition-link:hover {
+    scale: 1.2;
+}
+
+
+.visit-navigation-ladybug {
+    position: absolute;
+    top: 417px;
+    left: 1272px;
+    width: 62px;
+    height: 110px;
+    object-fit: contain;
+    z-index: 1000;
+    pointer-events: none;
+}

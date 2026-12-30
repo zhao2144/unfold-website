@@ -1,0 +1,205 @@
+body.event-document {
+    margin: 0;
+    color: #000;
+    font-family: "JustMeAgainDownHere", cursive;
+}
+
+
+#event-root {
+    position: relative;
+    width: 1573px;
+    height: 1005px;
+    overflow: hidden;
+    background: url("image/Union.png") center / cover no-repeat;
+}
+
+
+.event-title {
+    position: absolute;
+    left: 180px;
+    top: 220px;
+    margin: 0;
+
+    font-family: "Montserrat-Black", Arial, sans-serif;
+    font-size: 64px;
+    font-weight: 900;
+    line-height: 1.1;
+}
+
+
+.event-book {
+    position: absolute;
+    left: 180px;
+    top: 300px;
+    width: 1116px;
+    height: 390px;
+
+    display: flex;
+    box-shadow: 10px 12px 15px rgba(0, 0, 0, 0.18);
+    z-index: 110;
+}
+
+
+.event-left,
+.event-right {
+    position: relative;
+    width: 50%;
+    height: 100%;
+}
+
+
+.event-left {
+    background: linear-gradient(
+            to right,
+            #f9f463 0%,
+            #f9f463 74%,
+            #eeee6b 84%,
+            #aeb18d 100%
+    );
+}
+
+
+.event-right {
+    background: linear-gradient(
+            to right,
+            #c7c7c7 0%,
+            #f0f0f0 18%,
+            #f0f0f0 100%
+    );
+}
+
+
+.event-card {
+    position: absolute;
+    left: 150px;
+    top: 32px;
+    width: 329px;
+}
+
+
+.event-image {
+    display: block;
+    width: 329px;
+    height: 219px;
+    object-fit: contain;
+}
+
+.event-description {
+    margin: 18px 0 0;
+    font-family: "JustMeAgainDownHere", cursive;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.35;
+}
+
+
+.event-time {
+    margin: 20px 0 0;
+    font-family: "JustMeAgainDownHere", cursive;
+    font-size: 20px;
+    line-height: 1.2;
+}
+
+
+.event-page-number {
+    position: absolute;
+    bottom: 10px;
+    font-family: "JustMeAgainDownHere", cursive;
+    font-size: 22px;
+    line-height: 1;
+}
+
+.event-number-left {
+    left: 18px;
+}
+
+.event-number-right {
+    right: 24px;
+}
+
+
+.event-document .navigation a {
+    color: #000;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.event-document .menu-text > a {
+    transition: scale 0.25s ease;
+}
+
+.event-document .menu-text > a:hover {
+    scale: 1.2;
+}
+
+
+.event-document .ladybug {
+    pointer-events: none;
+    user-select: none;
+    -webkit-user-drag: none;
+}
+
+.event-page-number {
+    border: none;
+    background: transparent;
+    padding: 6px 10px;
+    bottom: 4px;
+    color: #000;
+    cursor: pointer;
+}
+
+.event-number-left {
+    left: 8px;
+}
+
+.event-number-right {
+    right: 14px;
+}
+
+
+.event-page-number:disabled {
+    opacity: 1;
+    cursor: default;
+}
+
+
+.event-page-number:not(:disabled):hover {
+    text-decoration: underline;
+}
+
+.event-page-number:focus-visible {
+    outline: 1px dashed #000;
+    outline-offset: 2px;
+}
+
+
+.event-flip-hint {
+    position: absolute;
+    left: 990px;
+    top: 708px;
+    width: 306px;
+
+    padding: 8px 0;
+    border: none;
+    background: transparent;
+
+    color: #000;
+    font-family: "JustMeAgainDownHere", cursive;
+    font-size: 26px;
+    font-weight: 400;
+    line-height: 1.2;
+    text-align: right;
+
+    cursor: pointer;
+    z-index: 110;
+}
+
+.event-flip-hint:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.event-flip-hint:focus-visible {
+    outline: 1px dashed #000;
+    outline-offset: 3px;
+}
